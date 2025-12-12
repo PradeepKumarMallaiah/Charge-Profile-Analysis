@@ -113,6 +113,14 @@ No protocol or hardware modification required
 Deployable at CSMS level
 Suitable for real-time extension
 
+**Key observations:**
+
+1. Strong diagonal dominance in confusion matrices
+
+2. MLP performs better on hybrid CPMA types (Types 4–6)
+
+3. Significant improvement over binary-only baselines 
+
 **🤝 Acknowledgment**
 
 This work was conducted at Iowa State University with valuable insights from collaborators in CPS security and smart grid research.
